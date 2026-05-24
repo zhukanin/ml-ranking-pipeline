@@ -1,0 +1,26 @@
+# data (все промежуточные датасеты)
+data/processed/
+*.parquet
+
+# models
+*.cbm
+*.txt
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual env
+.venv/
+
+# logs
+*.log
+
+# ML outputs
+submission.csv
+catboost_info/
+catboost_feature_importance.csv
+catboost_loss_function_change.csv
+*.cbm
+*.txt
+catboost_info/
